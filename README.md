@@ -34,3 +34,4 @@ Cardiovascular diseases (CVDs) are the number 1 cause of death globally, taking 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/cepdnaclk/e19-co544-Heart-Disease-Prediction-System.git
+# Heart-Disease-Prediction-System
